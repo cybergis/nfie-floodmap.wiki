@@ -8,7 +8,7 @@ Result: The first HAND map for CONUS at 10m resolution (April 15, 2016)
 * [USGS 3DEP national elevation dataset (NED) 10m](http://nationalmap.gov/elevation.html). 667GB, 180 billion cells
 * [USGS NationalMap national hydrography dataset (NHD)](http://nhd.usgs.gov/)
     * [NHDPlus](http://www.horizon-systems.com/nhdplus/): 1:100,000; 2.67 million vectors
-    * [NHD HR (high resolution)](ftp://rockyftp.cr.usgs.gov/vdelivery/Datasets/Staged/Hydrography/NHD/National/HighResolution/GDB/): 1:24,000; 30 million vectors
+    * [NHD HR (high resolution)](ftp://rockyftp.cr.usgs.gov/vdelivery/Datasets/Staged/Hydrography/NHD/National/HighResolution/GDB/): 1:24,000; 30 million vectors. For future use in soft burnin.
     * [Water Boundary Dataset (WBD)](ftp://rockyftp.cr.usgs.gov/vdelivery/Datasets/Staged/WBD)
 
 # Software environment
